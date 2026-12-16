@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>YOUR BRAND — Business Website Demo Preview</title>
+  <meta
+    name="description"
+    content="Universal mobile-first business landing page demo preview for local businesses in Uzbekistan. Customize text, photos, colors, and .uz domain."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="YOUR BRAND — Business Website Demo Preview" />
+  <meta
+    property="og:description"
+    content="Clean, modern, mobile-first website preview with UZ / RU / EN language switcher and Telegram lead capture."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 21V11l7-4 7 4v10l-7 4-7-4z' fill='none' stroke='%23FFFFFF' stroke-width='2.2' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23FFFFFF'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <!-- =========================================================================
+       DEMO PREVIEW BANNER — Delete this block when launching for a real client
+       ========================================================================= -->
+  <div class="demo-banner" role="region" aria-label="Demo preview notice">
+    <div class="container demo-banner__inner">
+      <span class="demo-banner__badge" data-i18n="demoBadge">DEMO</span>
+      <p class="demo-banner__text" data-i18n="demoBanner">
+        DEMO PREVIEW — All text, photos, colors &amp; domain (.uz) will be customized for your business
+      </p>
+    </div>
+  </div>
+  <!-- /DEMO PREVIEW BANNER -->
+
+  <!-- =========================================================================
+       1. STICKY NAVBAR
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+            <rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" opacity="0.55" />
+            <rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" opacity="0.55" />
+            <rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-logo-text" data-i18n="logoTag">[YOUR LOGO]</span>
+          <span class="brand-name" data-config="brandName">YOUR BRAND</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" id="nav-about" data-i18n="navAbout">About</a>
+        <a href="#services" class="nav-link" id="nav-services" data-i18n="navServices">Services</a>
+        <a href="#reviews" class="nav-link" id="nav-reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#contact" class="nav-link" id="nav-contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher" data-i18n-aria="langSwitcherAria">
+          <button type="button" class="lang-btn" id="lang-btn-uz" data-lang="uz" aria-pressed="false">UZ</button>
+          <button type="button" class="lang-btn" id="lang-btn-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn is-active" id="lang-btn-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <a href="#request-form" class="btn btn--primary btn--sm nav-cta" id="nav-cta" data-i18n="navCta">
+          Contact Us
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+          data-i18n-aria="menuToggleAria"
+        >
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer__inner">
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#about" class="mobile-nav__link" data-i18n="navAbout">About</a>
+          <a href="#services" class="mobile-nav__link" data-i18n="navServices">Services</a>
+          <a href="#reviews" class="mobile-nav__link" data-i18n="navReviews">Reviews</a>
+          <a href="#contact" class="mobile-nav__link" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="mobile-drawer__actions">
+          <a href="#request-form" class="btn btn--primary btn--md" id="drawer-cta" data-i18n="navCta">
+            Contact Us
+          </a>
+          <a
+            href="https://t.me/your_business_username"
+            data-config-href="telegram"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline btn--md"
+            id="drawer-telegram"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.5c.3.8 1.3.9 1.8.3l2.6-3.1 4.8 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.7-1.7-1.5-1.4z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <path d="M8.5 14.5l9.2-6.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span data-i18n="heroTelegramCta">Message on Telegram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================================
+         2. HERO SECTION
+         ========================================================================= -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">Your Industry · Tashkent &amp; Uzbekistan</p>
+          <h1 class="hero-title" data-i18n="heroTitle">
+            A Clear, Strong Headline About What Your Business Does
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Short two-line value proposition explaining how you help customers, solve their problem, and deliver reliable results every day.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#request-form" class="btn btn--primary btn--lg" id="hero-cta-book" data-i18n="heroPrimaryCta">
+              Book / Request Now
+            </a>
+            <a
+              href="https://t.me/your_business_username"
+              data-config-href="telegram"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--lg"
+              id="hero-cta-telegram"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.5c.3.8 1.3.9 1.8.3l2.6-3.1 4.8 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.7-1.7-1.5-1.4z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path d="M8.5 14.5l9.2-6.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span data-i18n="heroTelegramCta">Message on Telegram</span>
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Key business highlights">
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="statRatingValue">5.0★</span>
+              <span class="stat-label" data-i18n="statRatingLabel">Rating</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="statClientsValue">1,000+</span>
+              <span class="stat-label" data-i18n="statClientsLabel">Clients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="statExpValue">X+ Years</span>
+              <span class="stat-label" data-i18n="statExpLabel">Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="media-frame media-frame--hero" role="img" aria-label="Placeholder for your hero photo">
+            <div class="media-frame__backdrop" aria-hidden="true"></div>
+            <div class="media-frame__inner">
+              <div class="media-frame__icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M4 8a2 2 0 012-2h2.2l1.2-1.6A2 2 0 0111 3.6h2a2 2 0 011.6.8L15.8 6H18a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+              <p class="media-frame__title" data-i18n="heroPhotoTitle">Your Hero Photo</p>
+              <p class="media-frame__hint" data-i18n="heroPhotoHint">
+                High-resolution photo of your space, specialist, or product
+              </p>
+              <span class="media-frame__tag" data-i18n="photoFormatTag">16:10 · Photo Placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. ABOUT US SECTION
+         ========================================================================= -->
+    <section class="section section--subtle" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="media-frame media-frame--about" role="img" aria-label="Placeholder for your team or office photo">
+            <div class="media-frame__backdrop" aria-hidden="true"></div>
+            <div class="media-frame__inner">
+              <div class="media-frame__icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="9" cy="7" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                  <path
+                    d="M22 21v-2a4 4 0 00-3-3.87M16.5 3.63a3.5 3.5 0 010 6.74"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <p class="media-frame__title" data-i18n="aboutPhotoTitle">Your Business / Team Photo</p>
+              <p class="media-frame__hint" data-i18n="aboutPhotoHint">
+                Real photo of your team, interior, or workflow builds instant trust
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow" data-i18n="aboutEyebrow">About Us</p>
+          <h2 class="section-title" data-i18n="aboutTitle">About Your Company</h2>
+          <p class="section-text" data-i18n="aboutDesc">
+            A concise overview of your company story, mission, and standards. Explain why local clients trust your team and what makes your service experience comfortable, modern, and dependable.
+          </p>
+
+          <ul class="check-list">
+            <li class="check-list__item">
+              <span class="check-list__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.12" />
+                  <path d="M8.5 12.3l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-i18n="aboutPoint1">Certified specialists with proven practical experience</span>
+            </li>
+            <li class="check-list__item">
+              <span class="check-list__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.12" />
+                  <path d="M8.5 12.3l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-i18n="aboutPoint2">Modern equipment, comfortable space, and clear standards</span>
+            </li>
+            <li class="check-list__item">
+              <span class="check-list__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.12" />
+                  <path d="M8.5 12.3l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-i18n="aboutPoint3">Personal attention and support in Uzbek, Russian, and English</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. SERVICES / OFFERS GRID (4 CARDS)
+         ========================================================================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow" data-i18n="servicesEyebrow">Services &amp; Offers</p>
+          <h2 class="section-title" data-i18n="servicesTitle">Your Main Services or Programs</h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">
+            Clear packages with upfront pricing so clients immediately understand what you offer.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="service1Title">Service or Course 01</h3>
+            <p class="card-text" data-i18n="service1Desc">
+              Short two-line description explaining who this offer is for and what key result the client gets.
+            </p>
+            <div class="service-card__footer">
+              <p class="service-price" data-i18n="service1Price">From XXX,000 UZS</p>
+              <button type="button" class="btn btn--soft btn--md service-cta" id="service-cta-1" data-service-index="1" data-i18n="serviceCta">
+                Request Service
+              </button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="service2Title">Service or Course 02</h3>
+            <p class="card-text" data-i18n="service2Desc">
+              Short two-line description highlighting your signature package, duration, or main client benefit.
+            </p>
+            <div class="service-card__footer">
+              <p class="service-price" data-i18n="service2Price">From XXX,000 UZS</p>
+              <button type="button" class="btn btn--soft btn--md service-cta" id="service-cta-2" data-service-index="2" data-i18n="serviceCta">
+                Request Service
+              </button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="service3Title">Service or Course 03</h3>
+            <p class="card-text" data-i18n="service3Desc">
+              Short two-line description showing flexible scheduling, specialist support, or popular add-ons.
+            </p>
+            <div class="service-card__footer">
+              <p class="service-price" data-i18n="service3Price">From XXX,000 UZS</p>
+              <button type="button" class="btn btn--soft btn--md service-cta" id="service-cta-3" data-service-index="3" data-i18n="serviceCta">
+                Request Service
+              </button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.2 6.7 19l1-5.8L3.5 9.1l5.9-.8L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="service4Title">Service or Course 04</h3>
+            <p class="card-text" data-i18n="service4Desc">
+              Short two-line description for your premium plan, full package, or custom corporate option.
+            </p>
+            <div class="service-card__footer">
+              <p class="service-price" data-i18n="service4Price">From XXX,000 UZS</p>
+              <button type="button" class="btn btn--soft btn--md service-cta" id="service-cta-4" data-service-index="4" data-i18n="serviceCta">
+                Request Service
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. WHY CHOOSE US (4 ADVANTAGES)
+         ========================================================================= -->
+    <section class="section section--subtle" id="advantages">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow" data-i18n="advantagesEyebrow">Why Choose Us</p>
+          <h2 class="section-title" data-i18n="advantagesTitle">Key Advantages for Your Clients</h2>
+          <p class="section-subtitle" data-i18n="advantagesSubtitle">
+            Four clear reasons visitors feel confident choosing your business over competitors.
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="card advantage-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="adv1Title">Advantage 01 — Fast &amp; Reliable</h3>
+            <p class="card-text" data-i18n="adv1Desc">
+              Quick booking response, zero unnecessary waiting, and consistent quality at every visit.
+            </p>
+          </article>
+
+          <article class="card advantage-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 15a5 5 0 100-10 5 5 0 000 10z" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8.5 14.5L7 21l5-2.5L17 21l-1.5-6.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="adv2Title">Advantage 02 — Experienced Team</h3>
+            <p class="card-text" data-i18n="adv2Desc">
+              Qualified specialists who explain everything clearly and tailor solutions to your goals.
+            </p>
+          </article>
+
+          <article class="card advantage-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="6" width="18" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M3 10h18M7 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="adv3Title">Advantage 03 — Transparent Pricing</h3>
+            <p class="card-text" data-i18n="adv3Desc">
+              Clear cost agreed upfront in UZS with no hidden fees, plus convenient payment options.
+            </p>
+          </article>
+
+          <article class="card advantage-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1113 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="adv4Title">Advantage 04 — Convenient Location</h3>
+            <p class="card-text" data-i18n="adv4Desc">
+              Easy to reach by metro or car with clear navigation landmarks and comfortable parking.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. CLIENT REVIEWS (3 CARDS)
+         ========================================================================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow" data-i18n="reviewsEyebrow">Client Reviews</p>
+          <h2 class="section-title" data-i18n="reviewsTitle">What Happy Customers Say</h2>
+          <p class="section-subtitle" data-i18n="reviewsSubtitle">
+            Real feedback from your clients builds immediate confidence before their first visit.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="card review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="starsAria">
+              <span aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+              </span>
+            </div>
+            <blockquote class="review-quote" data-i18n="review1Quote">
+              “Short real review from one of your happy customers goes here. Polite staff, fast booking, and great results.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">C1</span>
+              <div>
+                <p class="review-name" data-i18n="review1Author">Client Name 01</p>
+                <p class="review-meta" data-i18n="review1Meta">Service or Course 01</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="starsAria">
+              <span aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+              </span>
+            </div>
+            <blockquote class="review-quote" data-i18n="review2Quote">
+              “Short real review from one of your happy customers goes here. Clear pricing, clean atmosphere, and punctual service.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">C2</span>
+              <div>
+                <p class="review-name" data-i18n="review2Author">Client Name 02</p>
+                <p class="review-meta" data-i18n="review2Meta">Service or Course 02</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars" data-i18n-aria="starsAria">
+              <span aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" /></svg>
+              </span>
+            </div>
+            <blockquote class="review-quote" data-i18n="review3Quote">
+              “Short real review from one of your happy customers goes here. Convenient location and very attentive specialists.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">C3</span>
+              <div>
+                <p class="review-name" data-i18n="review3Author">Client Name 03</p>
+                <p class="review-meta" data-i18n="review3Meta">Service or Course 03</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. QUICK REQUEST FORM
+         ========================================================================= -->
+    <section class="section section--subtle" id="request-form">
+      <div class="container">
+        <div class="request-card reveal">
+          <div class="request-card__info">
+            <p class="eyebrow" data-i18n="formEyebrow">Quick Request</p>
+            <h2 class="section-title" data-i18n="formTitle">Book a Visit or Ask a Question</h2>
+            <p class="section-text" data-i18n="formSubtitle">
+              Leave your phone number for a quick callback, or send your request directly to Telegram in one tap.
+            </p>
+            <ul class="check-list">
+              <li class="check-list__item">
+                <span class="check-list__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.12" />
+                    <path d="M8.5 12.3l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span data-i18n="formBullet1">Fast confirmation during working hours</span>
+              </li>
+              <li class="check-list__item">
+                <span class="check-list__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.12" />
+                    <path d="M8.5 12.3l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span data-i18n="formBullet2">Direct notifications to your manager’s Telegram</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="request-card__form-wrap">
+            <form id="lead-form" class="lead-form" novalidate>
+              <div class="form-field">
+                <label for="field-name" class="form-label" data-i18n="labelName">Your Name</label>
+                <input
+                  id="field-name"
+                  name="name"
+                  type="text"
+                  class="form-input"
+                  autocomplete="name"
+                  required
+                  placeholder="Enter your name"
+                  data-i18n-placeholder="placeholderName"
+                />
+                <p id="error-name" class="field-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="field-phone" class="form-label" data-i18n="labelPhone">
+                  Phone Number (+998 XX XXX XX XX)
+                </label>
+                <input
+                  id="field-phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  class="form-input"
+                  autocomplete="tel"
+                  required
+                  placeholder="+998 90 000 00 00"
+                  data-i18n-placeholder="placeholderPhone"
+                />
+                <p id="error-phone" class="field-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="field-message" class="form-label" data-i18n="labelMessage">Message / Service</label>
+                <textarea
+                  id="field-message"
+                  name="message"
+                  rows="3"
+                  class="form-input form-textarea"
+                  placeholder="Which service or time works best for you?"
+                  data-i18n-placeholder="placeholderMessage"
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="form-submit-btn" class="btn btn--primary btn--lg" data-i18n="formSubmit">
+                  Submit Request
+                </button>
+                <a
+                  id="form-telegram-btn"
+                  href="https://t.me/your_business_username"
+                  data-config-href="telegram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline btn--lg"
+                >
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.5c.3.8 1.3.9 1.8.3l2.6-3.1 4.8 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.7-1.7-1.5-1.4z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                    <path d="M8.5 14.5l9.2-6.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                  <span data-i18n="formTelegram">Send via Telegram</span>
+                </a>
+              </div>
+            </form>
+
+            <div id="form-success" class="form-success" hidden role="status" aria-live="polite">
+              <div class="form-success__icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.14" />
+                  <path d="M8 12.5l2.7 2.7 5.3-5.7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="form-success__title" data-i18n="formSuccessTitle">Demo Request Received!</h3>
+              <p class="form-success__text" id="form-success-text"></p>
+              <button type="button" id="form-reset-btn" class="btn btn--outline btn--md" data-i18n="formReset">
+                Send Another Request
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. LOCATION & CONTACT SECTION
+         ========================================================================= -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow" data-i18n="contactEyebrow">Location &amp; Contact</p>
+          <h2 class="section-title" data-i18n="contactTitle">Visit or Reach Out Anytime</h2>
+          <p class="section-text" data-i18n="contactSubtitle">
+            All phone numbers, working hours, social links, and map pins are updated in seconds from a single config.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-item">
+              <dt class="contact-item__label">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1113 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor" stroke-width="1.8" />
+                    <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                </span>
+                <span data-i18n="contactAddressLabel">Address</span>
+              </dt>
+              <dd class="contact-item__value" data-config="address">Your Street, District, Tashkent</dd>
+            </div>
+
+            <div class="contact-item">
+              <dt class="contact-item__label">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M5.4 3h3.2c.6 0 1.1.4 1.2 1l.7 3.1c.1.5-.1 1-.5 1.3L8.4 9.7a13 13 0 005.9 5.9l1.3-1.6c.3-.4.8-.6 1.3-.5l3.1.7c.6.1 1 .6 1 1.2v3.2c0 .7-.6 1.3-1.3 1.3C10.5 20.5 3.5 13.5 4.1 4.3 4.1 3.6 4.7 3 5.4 3z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span data-i18n="contactPhoneLabel">Phone</span>
+              </dt>
+              <dd class="contact-item__value">
+                <a
+                  href="tel:+998000000000"
+                  data-config-href="phone"
+                  data-config="phoneDisplay"
+                  class="contact-phone-link"
+                  id="contact-phone-link"
+                >
+                  +998 (XX) XXX-XX-XX
+                </a>
+              </dd>
+            </div>
+
+            <div class="contact-item">
+              <dt class="contact-item__label">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span data-i18n="contactHoursLabel">Working Hours</span>
+              </dt>
+              <dd class="contact-item__value" data-config="workingHours">Mon–Sat, 09:00–20:00</dd>
+            </div>
+          </dl>
+
+          <div class="contact-socials">
+            <a
+              href="https://t.me/your_business_username"
+              data-config-href="telegram"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary btn--md"
+              id="contact-telegram-btn"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.5c.3.8 1.3.9 1.8.3l2.6-3.1 4.8 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.7-1.7-1.5-1.4z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path d="M8.5 14.5l9.2-6.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Telegram</span>
+            </a>
+
+            <a
+              href="https://instagram.com/your_business_instagram"
+              data-config-href="instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--md"
+              id="contact-instagram-btn"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-map reveal">
+          <div class="map-placeholder">
+            <svg class="map-svg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="600" height="420" fill="#F1F5F9" />
+              <!-- Subtle park & urban blocks -->
+              <rect x="42" y="38" width="140" height="92" rx="14" fill="#E2E8F0" opacity="0.65" />
+              <rect x="218" y="42" width="170" height="84" rx="14" fill="#E2E8F0" opacity="0.5" />
+              <rect x="424" y="34" width="136" height="98" rx="14" fill="#DCFCE7" opacity="0.7" />
+              <rect x="46" y="168" width="132" height="110" rx="14" fill="#E2E8F0" opacity="0.55" />
+              <rect x="214" y="162" width="176" height="118" rx="14" fill="#FFFFFF" opacity="0.9" />
+              <rect x="424" y="168" width="132" height="108" rx="14" fill="#E2E8F0" opacity="0.55" />
+              <rect x="46" y="310" width="212" height="82" rx="14" fill="#E2E8F0" opacity="0.6" />
+              <rect x="290" y="310" width="266" height="82" rx="14" fill="#E2E8F0" opacity="0.5" />
+              <!-- Streets -->
+              <path d="M0 148h600M0 292h600" stroke="#FFFFFF" stroke-width="16" />
+              <path d="M198 0v420M406 0v420" stroke="#FFFFFF" stroke-width="14" />
+              <path d="M0 148h600M0 292h600" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7" />
+              <path d="M198 0v420M406 0v420" stroke="#CBD5E1" stroke-width="1.5" opacity="0.7" />
+              <circle cx="198" cy="148" r="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+            </svg>
+
+            <div class="map-overlay">
+              <div class="map-pin-wrap" aria-hidden="true">
+                <span class="map-pin-halo"></span>
+                <span class="map-pin">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1113 0c0 5.4-6.5 11-6.5 11z" fill="#2563EB" />
+                    <circle cx="12" cy="10" r="2.6" fill="#FFFFFF" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="map-label-card">
+                <p class="map-label-card__brand" data-config="brandName">YOUR BRAND</p>
+                <p class="map-label-card__address" data-config="address">Your Street, District, Tashkent</p>
+                <p class="map-label-card__placeholder" data-i18n="mapPlaceholderLabel">
+                  Your Google / Yandex Map Pin Goes Here
+                </p>
+              </div>
+            </div>
+
+            <div class="map-shortcuts">
+              <a
+                href="https://maps.google.com/?q=Tashkent,+Uzbekistan"
+                data-config-href="googleMaps"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-link"
+                id="map-google-link"
+              >
+                <span data-i18n="openGoogleMaps">Google Maps</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a
+                href="https://yandex.uz/maps/?text=Tashkent"
+                data-config-href="yandexMaps"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-link"
+                id="map-yandex-link"
+              >
+                <span data-i18n="openYandexMaps">Yandex Maps</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER & MOBILE QUICK-ACTION BAR
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand__name" data-config="brandName">YOUR BRAND</span>
+        <p class="footer-copyright" id="footer-copyright">© 2026 YOUR BRAND</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <nav class="mobile-action-bar" id="mobile-action-bar" aria-label="Quick contact actions">
+    <a
+      href="tel:+998000000000"
+      data-config-href="phone"
+      class="mobile-action-bar__btn mobile-action-bar__btn--call"
+      id="mobile-call-btn"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M5.4 3h3.2c.6 0 1.1.4 1.2 1l.7 3.1c.1.5-.1 1-.5 1.3L8.4 9.7a13 13 0 005.9 5.9l1.3-1.6c.3-.4.8-.6 1.3-.5l3.1.7c.6.1 1 .6 1 1.2v3.2c0 .7-.6 1.3-1.3 1.3C10.5 20.5 3.5 13.5 4.1 4.3 4.1 3.6 4.7 3 5.4 3z"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linejoin="round"
+        />
+      </svg>
+      <span data-i18n="mobileCallBtn">Call</span>
+    </a>
+
+    <a
+      href="https://t.me/your_business_username"
+      data-config-href="telegram"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mobile-action-bar__btn mobile-action-bar__btn--tg"
+      id="mobile-telegram-btn"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.5c.3.8 1.3.9 1.8.3l2.6-3.1 4.8 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.7-1.7-1.5-1.4z"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linejoin="round"
+        />
+        <path d="M8.5 14.5l9.2-6.7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+      </svg>
+      <span data-i18n="mobileTelegramBtn">Telegram</span>
+    </a>
+  </nav>
+</body>
+</html>
